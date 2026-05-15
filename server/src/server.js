@@ -9,6 +9,9 @@ import connectDatabase from "./config/db.config.js";
 import notFound from "./middleware/notFound.js";
 import errorHandler from "./middleware/errorHandler.js";
 import authRoutes from "./routes/auth.routes.js";
+import invoiceRoutes from "./routes/invoice.routes.js";
+import clientRoutes from "./routes/client.routes.js";
+import overdueInvoiceJob from "./jobs/overdueInvoice.job.js";
 
 const app = express();
 
@@ -39,6 +42,10 @@ app.get("/health", (req, res) => {
 });
 
 app.use("/api/v1/auth", authRoutes);
+app.use("/api/v1/invoices", invoiceRoutes);
+app.use("/api/v1/clients", clientRoutes);
+
+overdueInvoiceJob();
 
 app.use(notFound);
 app.use(errorHandler);

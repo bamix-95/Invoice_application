@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { Link, Navigate } from "react-router-dom";
-import { useRegister } from "../hooks/useAuth";
-import useAuthStore from "../store/authStore";
-import AuthLayout from "../components/layout/AuthLayout";
-import Input from "../components/ui/Input";
-import Button from "../components/ui/Button";
-import Alert from "../components/ui/Alert";
+import { useRegister } from "../../hooks/useAuth";
+import useAuthStore from "../../store/authStore";
+import AuthLayout from "../../components/layout/AuthLayout";
+import Input from "../../components/ui/Input";
+import Button from "../../components/ui/Button";
+import Alert from "../../components/ui/Alert";
 
 const RegisterPage = () => {
   const [form, setForm] = useState({ name: "", email: "", password: "" });

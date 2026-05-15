@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { Link, Navigate } from "react-router-dom";
-import { useLogin } from "../hooks/useAuth";
-import useAuthStore from "../store/authStore";
-import AuthLayout from "../components/layout/AuthLayout";
-import Input from "../components/ui/Input";
-import Button from "../components/ui/Button";
-import Alert from "../components/ui/Alert";
+import { useLogin } from "../../hooks/useAuth";
+import useAuthStore from "../../store/authStore";
+import AuthLayout from "../../components/layout/AuthLayout";
+import Input from "../../components/ui/Input";
+import Button from "../../components/ui/Button";
+import Alert from "../../components/ui/Alert";
 
 const LoginPage = () => {
   const [form, setForm] = useState({ email: "", password: "" });
